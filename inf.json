@@ -1,0 +1,42 @@
+{
+  "name": "ktools",
+  "author": "kriaiss",
+  "version": "2.0.0",
+  "ktools_version": "2.0.0",
+  "description": "modular plugin manager, global hotkey hub, and updater for macos",
+  "readme": "menu bar hub for managing plugins, repositories, global shortcuts, and updates on macos.\n\n**highlights:**\n- **plugins & repositories**: install, update, import from `.zip`, reload, and remove plugins across official or custom repositories\n- **global hotkeys**: bind, clear, and reset system-wide shortcuts with conflict detection across installed plugins\n- **updates & dependencies**: manual or scheduled update checks that preserve your settings, plus automatic dependency installation\n- **interface & diagnostics**: liquid glass windows (with system blur on older macos), toast notifications, and live log viewer\n- a marketing tactic to make you install it\n\n**requires:** macos (accessibility & input monitoring permissions for hotkeys), python 3.9+ · **dependencies:** `pyqt6`, `pyobjc-core`, `pyobjc-framework-cocoa`, `pyobjc-framework-quartz`",
+  "preview": "ktools_pmanager_dark.png",
+  "screenshots": [
+    "ktools_pmanager_dark.png",
+    "ktools_pmanager_light.png",
+    "ktools_repos_dark.png",
+    "ktools_repos_light.png",
+    "ktools_updates_dark.png",
+    "ktools_updates_light.png",
+    "ktools_hotkeys_dark.png",
+    "ktools_hotkeys_light.png",
+    "ktools_dmanager_dark.png",
+    "ktools_dmanager_light.png",
+    "ktools_about_dark.png",
+    "ktools_about_light.png",
+    "ktools_logs_dark.png",
+    "ktools_logs_light.png"
+  ],
+  "dependencies": [
+    "pyqt6",
+    "pyobjc-core",
+    "pyobjc-framework-cocoa",
+    "pyobjc-framework-quartz"
+  ],
+  "preserve": [
+    "hotkeys.json",
+    "ktools_settings.json",
+    ".venv",
+    ".venv_test",
+    "venv",
+    ".git",
+    "dev_logs",
+    "dev_scripts",
+    "scratch"
+  ]
+}
